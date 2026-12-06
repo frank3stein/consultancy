@@ -1,3 +1,13 @@
+# Consultancy
+
+Frontend and cloud teaching site for Emil Martinov, built with Svelte.
+
+**Live site:** https://frank3stein.github.io/consultancy/
+
+Deploy with `npm run deploy`, which builds and publishes `public/` to the `gh-pages` branch.
+
+---
+
 *Looking for a shareable component template? Go here --> [sveltejs/component-template](https://github.com/sveltejs/component-template)*
 
 ---
