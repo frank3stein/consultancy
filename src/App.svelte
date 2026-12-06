@@ -225,6 +225,6 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>Martinov — frontend and cloud teaching. {profile.name}.</p>
+    <p>Consultancy — frontend and cloud teaching. {profile.name}.</p>
   </div>
 </footer>

@@ -10,9 +10,9 @@
 <header class="site-header" class:open>
   <div class="wrap nav">
     <a class="brand" href="#top" on:click={close}>
-      <span class="mark">EM</span>
+      <span class="mark">EVM</span>
       <span>
-        <span class="brand-name">Martinov</span>
+        <span class="brand-name">Consultancy</span>
         <span class="brand-kicker">Frontend and cloud teaching</span>
       </span>
     </a>

@@ -1,6 +1,6 @@
 export const profile = {
   name: "Emil Martinov",
-  practice: "Martinov",
+  practice: "Consultancy",
   email: "martinov.emil@gmail.com",
   links: [
     { label: "Email", href: "mailto:martinov.emil@gmail.com" },

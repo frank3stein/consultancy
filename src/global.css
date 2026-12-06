@@ -93,18 +93,26 @@ a {
 .mark {
   display: grid;
   place-items: center;
-  width: 2.4rem;
-  height: 2.4rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
   border-radius: 0.4rem;
   background: var(--pine);
   color: #f6f1e7;
   font-family: var(--serif);
-  font-weight: 560;
+  font-size: 0.85rem;
+  font-weight: 620;
+  letter-spacing: 0.02em;
 }
 
 .brand-name {
-  font-weight: 700;
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  font-weight: 620;
+  line-height: 1.05;
   letter-spacing: -0.02em;
+  color: var(--ink);
 }
 
 .brand-kicker {
@@ -681,6 +689,22 @@ form button:hover {
 
   h1 {
     max-width: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand {
+    gap: 0.6rem;
+  }
+
+  .brand-name {
+    font-size: 1.3rem;
+  }
+
+  .brand-kicker {
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+    line-height: 1.35;
   }
 }
 
